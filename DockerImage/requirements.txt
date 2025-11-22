@@ -1,0 +1,9 @@
+praw
+tqdm
+vaderSentiment
+pandas
+mastodon.py
+requests
+python-dateutil
+elasticsearch==8.5.1
+elastic-transport==8.4.0

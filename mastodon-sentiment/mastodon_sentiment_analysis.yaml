@@ -1,0 +1,16 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: mastodon-sentiment-analysis-job
+  namespace: default
+spec:
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: mastodon-sentiment-analysis
+          image: unipirate/mastodon_sentiment_analysis:latest
+          imagePullPolicy: Always
+          env:
+            - name: ELASTICSEARCH_HOST
+              value: https://elasticsearch-master.group13.svc.cluster.local:9200
